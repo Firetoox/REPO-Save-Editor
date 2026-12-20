@@ -1,7 +1,7 @@
 {
   "name": "repo-save-editor",
   "productName": "REPO Save Editor",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "description": "Back up, edit and restore R.E.P.O. save games (German and English) – unofficial fan tool",
   "keywords": [
     "repo",
@@ -40,14 +40,15 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "electron": "45.6.0",
+    "electron": "45.8.0",
     "electron-builder": "26.18.0",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "17.15.0"
   },
   "overrides": {
     "minimatch@>=7": "^11.0.10",
-    "tar@>=7": "^8.1.4"
+    "tar@>=7": "^8.1.4",
+    "semver@>=7.0.0 <7.8.6": "^7.8.6"
   },
   "build": {
     "appId": "de.reposaveeditor.app",
